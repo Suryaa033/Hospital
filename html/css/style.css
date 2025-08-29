@@ -1,0 +1,118 @@
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .top-bar {
+        background-color: cornflowerblue;
+        text-transform: uppercase;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+     
+    }
+
+    div span{
+        margin-left: 50px;
+        color: black;
+    }
+
+    div span a{
+        text-decoration: none;
+        color: yellow;
+    }
+
+    .logo, .logo-dwn {
+        margin-left: 200px;
+    }
+
+    .image {
+        margin-left: 20px;
+    }
+
+    
+    nav ul {
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 10px;
+        list-style: none;
+        background-color: transparent;
+    }
+  
+  li {
+    margin: 0 15px;
+    list-style: none;
+  }
+  
+  li a {
+    display: inline;
+    color: black;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0;
+    height: 16px;
+  }
+  
+  li a:hover, .dropdown:hover .dropbtn {
+    background-color: rgb(23, 23, 241);
+  }
+  
+  li.dropdown {
+    display: inline-block;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: lightgrey;
+  }
+  
+  .dropdown-content a {
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+  }
+  
+  .dropdown-content a:hover {background-color: rgb(72, 72, 236);}
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  .Overview {
+
+    text-align: left;
+    text-transform: uppercase;
+    padding: 20px;
+
+  }
+  p {
+     font-size: medium;
+     text-transform: capitalize;
+     color: rgb(114, 114, 114);
+  }
+  .button {
+    color: rgb(97, 97, 246);
+  }
+  .button :hover {
+    background-color: blue;
+    
+    
+  }
+  .down {
+    background-color: rgb(89, 89, 232);
+    padding: 10px;
+  }
+  .logo-dwn {
+    position: absolute;
+  }
+  .copy-rights p, a {
+    padding-right: 100px;
+    color: rgb(163, 163, 241);
+    text-align: right;
+  }
+  
